@@ -5,8 +5,10 @@ require('dotenv').config({
 });
 
 const connectDB = require('./configs/db.js');
+const grok = require('./configs/grok.js');
 
 connectDB();
+grok();
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
